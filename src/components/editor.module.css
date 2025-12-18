@@ -1,0 +1,75 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid #e3e4e8;
+  border-radius: 12px;
+  background: #f8f9fb;
+  flex-wrap: wrap;
+}
+
+.toolbar button {
+  border: 1px solid #dcdfe4;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.12s ease, transform 0.12s ease;
+}
+
+.toolbar button:hover {
+  background: #f1f2f6;
+}
+
+.toolbar button:active {
+  transform: translateY(1px);
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background: #dcdfe4;
+  margin: 0 4px;
+}
+
+.surface {
+  flex: 1;
+  border: 1px solid #e3e4e8;
+  border-radius: 14px;
+  padding: 16px;
+  background: #fff;
+  overflow: auto;
+  min-height: 480px;
+}
+
+.surface :global(.ProseMirror) {
+  outline: none;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.surface :global(.ProseMirror p) {
+  margin: 0 0 10px;
+}
+
+.surface :global(.ProseMirror ul),
+.surface :global(.ProseMirror ol) {
+  padding-left: 20px;
+  margin: 0 0 10px;
+}
+
+.surface :global(.ProseMirror blockquote) {
+  border-left: 3px solid #d0d7e2;
+  margin: 0 0 10px;
+  padding-left: 10px;
+  color: #4d5565;
+}

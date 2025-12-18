@@ -1,0 +1,136 @@
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #e3e4e8;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #f7f7fa 0%, #ffffff 100%);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e3e4e8;
+  background: #f3f3f8;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.sub {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.modelBadge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid #c4c7d1;
+  font-size: 12px;
+  background: #fff;
+}
+
+.list {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bubble {
+  max-width: 86%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  border: 1px solid #e3e4e8;
+}
+
+.user {
+  align-self: flex-end;
+  background: #f4edff;
+  border-color: #d9c9ff;
+}
+
+.assistant {
+  align-self: flex-start;
+  background: #f8fafc;
+  border-color: #e0e7ff;
+}
+
+.placeholder {
+  color: #8a8f9e;
+  font-size: 13px;
+}
+
+.typing {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+.inputArea {
+  border-top: 1px solid #e3e4e8;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f9f9fb;
+}
+
+.inputArea textarea {
+  width: 100%;
+  min-height: 80px;
+  resize: vertical;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #dfe3eb;
+  font-size: 14px;
+  outline: none;
+}
+
+.inputArea textarea:focus {
+  border-color: #c2ccf7;
+  box-shadow: 0 0 0 2px rgba(93, 120, 255, 0.15);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions button {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #7c3aed;
+  background: linear-gradient(90deg, #7c3aed, #a855f7);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.actions button:hover {
+  filter: brightness(1.05);
+}
+
+.actions button:active {
+  transform: translateY(1px);
+}
+
+.actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
